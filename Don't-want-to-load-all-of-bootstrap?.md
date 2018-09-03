@@ -4,10 +4,10 @@ Sure, no problem, in fact the team behind bootstrap encourage users to just load
 However there are some things that yo might need to consider. In most cases you still want to load the files below just to make sure you have access to all mixins, functions and variables needed for your specific component.
 
 ```scss
-@import "~@seb-style/variables/variables"; // imports all sass variables used by bootstrap*
-@import "~@seb-style/bootstrap/dist/scss/styles/functions"; // import all sass functions used by bootstrap*
-@import "~@seb-style/bootstrap/dist/scss/styles/mixins"; // import all mixins used by bootstrap* 
-@import "~@seb-style/bootstrap/dist/scss/styles/reboot"; // normalize browser differences using normalize.css**
+@import "~@sebgroup/bootstrap/scss/variables"; // imports all sass variables used by bootstrap*
+@import "~@sebgroup/bootstrap/scss/styles/functions"; // import all sass functions used by bootstrap*
+@import "~@sebgroup/bootstrap/scss/styles/mixins"; // import all mixins used by bootstrap* 
+@import "~@sebgroup/bootstrap/scss/styles/reboot"; // normalize browser differences using normalize.css**
 
 ```
 \* Won't add any overhead as these files won't be compiled to css (only contains variables, functions and mixins)
@@ -16,14 +16,14 @@ However there are some things that yo might need to consider. In most cases you 
 ### 2. Add the right fonts
 In most cases you'll want to use our font too...
 ```scss
-$seb-font-path: "~@seb-style/fonts/fonts" !default; // set the path for where the fonts are located
-@import "~@seb-style/fonts/scss/seb-fonts"; // import seb fonts
+$seb-font-path: "~@sebgroup/fonts/fonts" !default; // set the path for where the fonts are located
+@import "~@sebgroup/fonts/scss/seb-fonts"; // import seb fonts
 ```
 
 ### 3. Add the component(s) or style(s) you need:
 ```scss
-@import "~@seb-style/bootstrap/dist/scss/styles/tables"; // import styles for tables
-@import "~@seb-style/bootstrap/dist/scss/styles/buttons"; // import styles for buttons
+@import "~@sebgroup/bootstrap/scss/styles/tables"; // import styles for tables
+@import "~@sebgroup/bootstrap/scss/styles/buttons"; // import styles for buttons
 ```
 
 Below is a list of all the different styles you can import.
