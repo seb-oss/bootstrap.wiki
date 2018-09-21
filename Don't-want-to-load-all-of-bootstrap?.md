@@ -66,3 +66,4 @@ Below is a list of all the different styles you can import.
 |carousel| style for carousels|
 |utilities| utility classes used for visibility, alignment, sizes, responsiveness etc. |
 |fifth-element| background classes using our fifth element|
+|scroll| style for scrollbars|
