@@ -6,7 +6,7 @@ However there are some things that yo might need to consider. In most cases you 
 ```scss
 @import "~@sebgroup/bootstrap/scss/variables"; // imports all sass variables used by bootstrap*
 @import "~@sebgroup/bootstrap/scss/styles/functions"; // import all sass functions used by bootstrap*
-@import "~@sebgroup/bootstrap/scss/styles/mixins"; // import all mixins used by bootstrap* 
+@import "~@sebgroup/bootstrap/scss/mixins/mixins"; // import all mixins used by bootstrap* 
 @import "~@sebgroup/bootstrap/scss/styles/reboot"; // normalize browser differences using normalize.css**
 
 ```
