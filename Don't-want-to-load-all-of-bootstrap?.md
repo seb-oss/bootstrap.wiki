@@ -4,13 +4,11 @@ Sure, no problem, in fact the team behind bootstrap encourage users to just load
 However there are some things that yo might need to consider. In most cases you still want to load the files below just to make sure you have access to all mixins, functions and variables needed for your specific component.
 
 ```scss
-@import "~@sebgroup/bootstrap/scss/variables"; // imports all sass variables used by bootstrap*
-@import "~@sebgroup/bootstrap/scss/styles/functions"; // import all sass functions used by bootstrap*
-@import "~@sebgroup/bootstrap/scss/mixins/mixins"; // import all mixins used by bootstrap* 
+@import "~@sebgroup/bootstrap/scss/core"; // imports all sass variables, mixins and functions used by bootstrap*
 @import "~@sebgroup/bootstrap/scss/styles/reboot"; // normalize browser differences using normalize.css**
 
 ```
-\* Won't add any overhead as these files won't be compiled to css (only contains variables, functions and mixins)
+\* Won't add any overhead as they won't be compiled to css (only contains variables, functions and mixins)
 <br>** Read more about normalize.css [here](https://github.com/necolas/normalize.css)
 
 ### 2. Add the right fonts
@@ -63,6 +61,7 @@ Below is a list of all the different styles you can import.
 |modal| style for modals|
 |tooltip| style for tooltips|
 |popover| style for popovers|
+|spinners| style for spinners|
 |carousel| style for carousels|
 |utilities| utility classes used for visibility, alignment, sizes, responsiveness etc. |
 |fifth-element| background classes using our fifth element|
