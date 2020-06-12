@@ -9,9 +9,9 @@ One of the primary goals for this project is to make it easy to follow, implemen
 
 
 ## Framework Agnostic
-One thing we know for sure is that frameworks for creating web and hybrid apps will change. However, no matter if you use Angular, React, Vue, Stenciljs, jQuery etc. or plain JavaScript in your project, they all have one thing in common and that is that they all rely on html markup and css for layout and styling. They all support css animations although some framework might support more advanced control of animations such as timing, animation events etc. with JavaScript.
+One thing we know for sure is that frameworks for creating web and hybrid apps will change. However, no matter if you use Angular, React, Vue, Stenciljs, jQuery etc. or plain JavaScript in your project, they all have one thing in common and that is that they all rely on html markup and css for layout and styling. They all support css animations although some frameworks support more advanced features like animations with timing, animation events etc.
 
-The goal for this project is to be able to work with all of them and all the JavaScript frameworks of the future that we haven't seen yet. More advanced components like datepickers, dropdowns, modals, accordions etc. relies not only JavaScript but often on complex markup structures with multiple components which makes it harder to create common styles to cater for all the use cases and implementations, which in turn brings us to the next bullet - Atomic Design.
+The goal for this project is to be able to work with all of them and all the JavaScript frameworks of the future that we haven't seen yet. More advanced components like datepickers, dropdowns, modals, accordions etc. relies not only on JavaScript but often on complex markup structures with multiple components which makes it harder to create common styles to cater for all the use cases and implementations, which in turn brings us to the next bullet - Atomic Design.
 
 ## Built on Atomic Design
 We aim to follow an [Atomic Design Pattern](https://atomicdesign.bradfrost.com/) because it not only makes it easier to work with and maintain complex components and markup structures, if used correctly it also helps create a more coherent user experience as bits and pieces of the design is reused.
