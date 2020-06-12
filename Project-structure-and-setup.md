@@ -19,7 +19,7 @@ We aim to follow an [Atomic Design Pattern](https://atomicdesign.bradfrost.com/)
 One example being a datepicker which usually consists of both a label, input filed, a popover element filled with buttons and maybe dropdowns and other components to. Before adding new things, look at the component to determine if it's an atom, molecule or an organism and try and re-use what we already have.
 
 ## Easy to extend and re-use
-It's always easier to create and build something new then modifying something that already exists as we don't have conflicting interests and we don't have to worry too much about breaking things as they are independent. Sure that's true, but if we apply the same logic to everything we do we're going to end up at inline styles again and the purpose of a design system and the use of CSS altogether is to ease re-use and simplify design changes as they cascade (from cascading style sheets). There are multiple ways that styles can be shared across components and projects. 
+It's always easier to create and build something new than modifying something that already exists as we don't have conflicting interests and we don't have to worry too much about breaking things as they are independent. Sure that's true, but if we apply the same logic to everything we do we're going to end up at inline styles again and the purpose of a design system and the use of CSS altogether is to ease re-use and simplify design changes as they cascade (from cascading style sheets). There are multiple ways that styles can be shared across components and projects. 
 
 This project is structured around these:
 * Variables
