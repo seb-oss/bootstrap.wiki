@@ -14,12 +14,12 @@ One thing we know for sure is that frameworks for creating web and hybrid apps w
 The goal for this project is to be able to work with all of them and all the JavaScript frameworks of the future that we haven't seen yet. More advanced components like datepickers, dropdowns, modals, accordions etc. relies not only on JavaScript but often on complex markup structures with multiple components which makes it harder to create common styles to cater for all the use cases and implementations, which in turn brings us to the next bullet - Atomic Design.
 
 ## Built on Atomic Design
-We aim to follow an [Atomic Design Pattern](https://atomicdesign.bradfrost.com/) because it not only makes it easier to work with and maintain complex components and markup structures, if used correctly it also helps create a more coherent user experience as bits and pieces of the design is reused.
+We aim to follow an [Atomic Design Pattern](https://atomicdesign.bradfrost.com/) because it not only makes it easier to work with and maintain complex components and markup structures, if used correctly it also helps create a more coherent user experience as bits and pieces of the design are re-used.
 
 One example being a datepicker which usually consists of both a label, input filed, a popover element filled with buttons and maybe dropdowns and other components to. Before adding new things, look at the component to determine if it's an atom, molecule or an organism and try and re-use what we already have.
 
 ## Easy to extend and re-use
-It's always easier to create new things as we don't have conflicting interests and we don't have to worry too much about things breaking if they don't have any common dependencies. Sure that's true but if we apply that logic to everything we do we're going to end up at inline styles again and the purpose of a design system and the use of CSS altogether is to ease re-use and simplify design changes as they cascade (from cascading style sheets). There are multiple ways that styles can be shared across components and projects. 
+It's always easier to create and build something new then modifying something that already exists as we don't have conflicting interests and we don't have to worry too much about breaking things as they are independent. Sure that's true, but if we apply the same logic to everything we do we're going to end up at inline styles again and the purpose of a design system and the use of CSS altogether is to ease re-use and simplify design changes as they cascade (from cascading style sheets). There are multiple ways that styles can be shared across components and projects. 
 
 This project is structured around these:
 * Variables
